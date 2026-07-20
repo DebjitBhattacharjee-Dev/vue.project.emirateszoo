@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EPZR One — Emirates Park Zoo & Resort Group unified operations portal" />
+  <title>EPZR One — Emirates Park Zoo & Resort</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/epzr_one/epzr-one/assets/epzr-logo.png" />
+
+  <!-- Google Fonts: Outfit (loaded ahead of Vue for no FOUT) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- EPZR One built CSS bundle -->
+  <link rel="stylesheet" href="/assets/epzr_one/epzr-one/style.css" />
+
+  <!--
+    Boot config injected from Frappe Python controller.
+    Vue app reads window.__EPZR_CONFIG__ to know who is logged in,
+    which roles they have, and the CSRF token for POST requests.
+  -->
+  <script>
+    window.__EPZR_CONFIG__ = {
+      user:       {{ epzr_user | tojson }},
+      full_name:  {{ epzr_full_name | tojson }},
+      user_roles: {{ epzr_user_roles | tojson }},
+      csrf_token: {{ epzr_csrf_token | tojson }},
+      site_url:   {{ epzr_site_url | tojson }},
+      is_frappe:  true
+    };
+  </script>
+</head>
+<body>
+  <!-- Vue 3 SPA Mount Point -->
+  <div id="app"></div>
+
+  <!-- Built Vue bundle (type=module for tree-shaking & code splitting) -->
+  <script type="module" src="/assets/epzr_one/epzr-one/main.js"></script>
+</body>
+</html>

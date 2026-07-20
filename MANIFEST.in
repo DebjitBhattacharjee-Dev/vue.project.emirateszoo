@@ -1,0 +1,4 @@
+include MANIFEST.in
+include requirements.txt
+include README.md
+recursive-include epzr_one *.py *.html *.json *.txt *.css *.js *.png *.svg *.ico *.woff *.woff2

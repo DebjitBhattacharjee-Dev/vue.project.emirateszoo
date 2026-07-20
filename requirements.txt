@@ -1,0 +1,1 @@
+# Frappe is a bench dependency — no additional Python packages needed

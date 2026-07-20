@@ -1,0 +1,32 @@
+# Node
+node_modules/
+npm-debug.log*
+.npm
+
+# Vite dev cache (NOT public/epzr-one — that must be committed for bench get-app)
+.vite/
+src/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# NOTE: epzr_one/public/epzr-one/ is intentionally NOT ignored.
+# The built Vue dist must be committed so bench get-app works without npm on the server.
